@@ -1,0 +1,79 @@
+:host {
+  display: block;
+  overflow-x: clip;
+}
+
+.header-box {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background-image: url('/assets/images/slide1-enhanced.jpg');
+  background-size: cover;
+  background-position: center center;
+}
+
+.header-box > .container {
+  width: 1170px;
+  max-width: calc(100vw - 30px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-service-card {
+  text-align: left;
+}
+
+.home-service-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 0 0 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.13);
+}
+
+.home-service-card h3,
+.home-service-card p {
+  text-align: center;
+}
+
+.home-service-card .more_btn {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media only screen and (max-width: 1199px) {
+  .header-box > .container {
+    width: 940px;
+  }
+}
+
+@media only screen and (max-width: 979px) {
+  .header-box > .container {
+    width: 748px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .header-box {
+    background-position: center top;
+  }
+
+  .header-box > .container {
+    width: 420px;
+  }
+
+  .home-service-image {
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .header-box > .container {
+    width: 300px;
+  }
+}

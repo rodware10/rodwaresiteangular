@@ -1,0 +1,17 @@
+﻿<div id="language-selector" class="language-selector" role="navigation" [attr.aria-label]="'COMMON.LANGUAGE_SELECTOR' | tr">
+  <span class="language-selector__icon" aria-hidden="true"><i class="fa fa-globe"></i></span>
+  <div class="language-selector__options">
+    <ng-container *ngFor="let language of translate.languages">
+      <span *ngIf="language.code === translate.currentLang" class="language-option language-option--active" aria-current="page">
+        <span class="language-option__code">{{ language.shortLabel }}</span>
+        <span class="language-option__name">{{ language.label }}</span>
+      </span>
+      <a *ngIf="language.code !== translate.currentLang" class="language-option" href="#" [attr.hreflang]="language.code" (click)="$event.preventDefault(); setLanguage(language.code)">
+        <span class="language-option__code">{{ language.shortLabel }}</span>
+        <span class="language-option__name">{{ language.label }}</span>
+      </a>
+    </ng-container>
+  </div>
+</div>
+
+

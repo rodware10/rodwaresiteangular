@@ -1,0 +1,99 @@
+﻿<div class="container">
+  <div class="wrapper">
+    <h2 class="v2">{{ isEnglish ? 'Contact' : 'Contacto' }}</h2>
+  </div>
+
+  <div class="row">
+    <div class="wrapper">
+      <div class="grid_4">
+        <h2 class="v2">{{ isEnglish ? 'Addresses' : 'Direcciones' }}</h2>
+        <address>
+          <dl>
+            <dt>Escazu,<br>San Jose, Costa Rica.</dt>
+            <dd><span>{{ isEnglish ? 'Phone:' : 'Telefono:' }}</span> +506 88290739</dd>
+            <dd><span>{{ isEnglish ? 'Phone:' : 'Telefono:' }}</span> {{ isEnglish ? '+506 25747329' : '+506 22280320' }}</dd>
+            <dd><span>{{ isEnglish ? 'USA Phone:' : 'Telefono USA :' }}</span> +1 305 767 0572</dd>
+            <dd><span>Email:</span> <a href="mailto:info@rodware.net" class="link4">info@rodware.net</a></dd>
+          </dl>
+        </address>
+      </div>
+
+      <div class="grid_8">
+        <h2 class="v2">{{ isEnglish ? 'Send your message' : 'Envie su comentario' }}</h2>
+        <form id="contact-form" novalidate (ngSubmit)="submitContact()">
+          <div class="success-message" *ngIf="sendSuccess">
+            {{ isEnglish ? 'Form sent' : 'Formulario enviado' }}
+          </div>
+          <div class="error-message form-status" *ngIf="sendError">
+            {{ isEnglish ? 'The message could not be sent. Please try again or email us directly.' : 'No se pudo enviar el mensaje. Intente de nuevo o escribanos directamente.' }}
+          </div>
+
+          <div class="wrapper">
+            <label class="name">
+              <input
+                type="text"
+                name="name"
+                [(ngModel)]="form.name"
+                [placeholder]="isEnglish ? 'Name*:' : 'Nombre*:'"
+                [class.invalid]="isInvalid('name')"
+              />
+              <span class="error-message" *ngIf="isInvalid('name')">
+                {{ isEnglish ? '*This is not a valid name.' : '*No es un nombre valido.' }}
+              </span>
+            </label>
+
+            <label class="email">
+              <input
+                type="email"
+                name="email"
+                [(ngModel)]="form.email"
+                placeholder="Email*:"
+                [class.invalid]="isInvalid('email')"
+              />
+              <span class="error-message" *ngIf="isInvalid('email')">
+                {{ isEnglish ? '*This is not a valid email.' : '*No es un email valido.' }}
+              </span>
+            </label>
+
+            <label class="phone last">
+              <input
+                type="text"
+                name="phone"
+                [(ngModel)]="form.phone"
+                [placeholder]="isEnglish ? 'Phone:' : 'Telefono:'"
+                [class.invalid]="isInvalid('phone')"
+              />
+              <span class="error-message" *ngIf="isInvalid('phone')">
+                {{ isEnglish ? '*Use digits only.' : '*No es un numero valido. Utilice solo digitos.' }}
+              </span>
+            </label>
+          </div>
+
+          <label class="message">
+            <textarea
+              name="message"
+              [(ngModel)]="form.message"
+              [placeholder]="isEnglish ? 'Message*:' : 'Mensaje*:'"
+              [class.invalid]="isInvalid('message')"
+            ></textarea>
+            <span class="error-message" *ngIf="isInvalid('message')">
+              {{ isEnglish ? '*The message is too short.' : '*El mensaje es muy corto.' }}
+            </span>
+          </label>
+
+          <div class="form_btns">
+            <button type="button" class="more_btn2 contact-button" (click)="resetForm()">
+              {{ isEnglish ? 'Clear' : 'Limpiar' }}
+            </button>
+            <button type="submit" class="more_btn v3 contact-button" [disabled]="sending">
+              {{ sending ? (isEnglish ? 'Sending...' : 'Enviando...') : (isEnglish ? 'Send' : 'Enviar') }}
+            </button>
+            <p class="txt14">{{ isEnglish ? '*Required field' : '*Campo requerido' }}</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="indent1"></div>

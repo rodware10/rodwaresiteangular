@@ -1,0 +1,17 @@
+:host {
+  display: block;
+  clear: both;
+  width: 100%;
+  background: #fc4b50;
+}
+
+footer {
+  background: #fc4b50;
+  min-height: 44px;
+}
+
+.footer_priv::after {
+  clear: both;
+  content: '';
+  display: table;
+}

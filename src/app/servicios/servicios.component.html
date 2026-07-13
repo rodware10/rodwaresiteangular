@@ -1,0 +1,61 @@
+﻿<ng-container *ngIf="translate.currentLang === 'en'; else esContent">
+<div class="container">
+														<h2 class="v2">Services</h2>
+							<p>Rodware helps organizations plan, build, maintain, and improve software and information systems with a practical, service-focused approach.</p>
+							<div class="row">
+								<div class="grid_3">
+									<h3><span class="link2">Software Engineering</span></h3>
+									<p>Custom desktop, web, and mobile applications designed around real operational needs.</p>
+									<a routerLink="/ingenieria-software" class="more_btn">Learn more</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Information Systems Consulting</span></h3>
+									<p>Technology planning, requirements analysis, platform recommendations, and implementation support.</p>
+									<a routerLink="/consultoria-sistemas-informacion" class="more_btn">Learn more</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Business Intelligence</span></h3>
+									<p>Reporting, analysis, and decision-support work based on the data already moving through the organization.</p>
+									<a routerLink="/business-intelligence" class="more_btn">Learn more</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Artificial Intelligence</span></h3>
+									<p>AI agents, model integrations, and automation services designed to improve productivity across teams.</p>
+									<a routerLink="/artificial-intelligence" class="more_btn">Learn more</a>
+								</div>
+							</div>
+													</div>
+					<div class="indent1"></div>
+</ng-container>
+<ng-template #esContent>
+<div class="container">
+														<h2 class="v2">Servicios</h2>
+							<p>Rodware ayuda a las organizaciones a planear, construir, mantener y mejorar software y sistemas de informaci&oacute;n con un enfoque pr&aacute;ctico y orientado al servicio.</p>
+							<div class="row">
+								<div class="grid_3">
+									<h3><span class="link2">Ingenier&iacute;a de Software</span></h3>
+									<p>Aplicaciones de escritorio, web y m&oacute;viles desarrolladas a la medida de necesidades operativas reales.</p>
+									<a routerLink="/ingenieria-software" class="more_btn">Leer m&aacute;s</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Consultor&iacute;a en Sistemas</span></h3>
+									<p>Planeaci&oacute;n tecnol&oacute;gica, levantamiento de requisitos, recomendaci&oacute;n de plataformas y acompa&ntilde;amiento de implementaci&oacute;n.</p>
+									<a routerLink="/consultoria-sistemas-informacion" class="more_btn">Leer m&aacute;s</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Business Intelligence</span></h3>
+									<p>Reportes, an&aacute;lisis y apoyo a la toma de decisiones con base en los datos que ya circulan en la organizaci&oacute;n.</p>
+									<a routerLink="/business-intelligence" class="more_btn">Leer m&aacute;s</a>
+								</div>
+								<div class="grid_3">
+									<h3><span class="link2">Inteligencia Artificial</span></h3>
+									<p>Agentes, integraciones de modelos y automatizaciones para mejorar productividad en distintas &aacute;reas.</p>
+									<a routerLink="/artificial-intelligence" class="more_btn">Leer m&aacute;s</a>
+								</div>
+							</div>
+													</div>
+					<div class="indent1"></div>
+</ng-template>
+
+
+

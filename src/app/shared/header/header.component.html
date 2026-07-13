@@ -1,0 +1,73 @@
+﻿<div id="stuck_container">
+  <header>
+    <div class="container">
+      <div class="row">
+        <div class="grid_12">
+          <div id="div-logo">
+            <a routerLink="/home" (click)="closeAll()"><img src="assets/images/logo.png" alt="Rodware Internacional S.A"></a>
+          </div>
+          <app-language-selector></app-language-selector>
+          <nav>
+            <ul class="sf-menu header_menu">
+              <li id="first-li" routerLinkActive="current"><a routerLink="/home" (click)="closeAll()">{{ 'MENU.HOME' | tr }}<strong></strong></a></li>
+              <li
+                routerLinkActive="current"
+                [class.menu-open]="isServicesOpen"
+                (mouseenter)="openServices()"
+                (mouseleave)="closeServices()"
+                (focusin)="openServices()"
+              >
+                <a
+                  href="#"
+                  class="menu-parent"
+                  aria-haspopup="true"
+                  [attr.aria-expanded]="isServicesOpen"
+                  (click)="toggleServices($event)"
+                ><span></span>{{ 'MENU.SERVICES' | tr }}<strong></strong></a>
+                <ul class="submenu">
+                  <li class="sub-menu" [class.menu-open]="isSoftwareOpen">
+                    <a
+                      routerLink="/ingenieria-software"
+                      aria-haspopup="true"
+                      [attr.aria-expanded]="isSoftwareOpen"
+                      (mouseenter)="openSoftware()"
+                      (focus)="openSoftware()"
+                      (click)="closeAll()"
+                    >{{ 'MENU.SOFTWARE_ENGINEERING' | tr }}</a>
+                    <ul class="submenu2">
+                      <li><a routerLink="/ingenieria-software" (click)="closeAll()">{{ 'MENU.SOFTWARE_ENGINEERING' | tr }}</a></li>
+                      <li><a routerLink="/aplicaciones-escritorio" (click)="closeAll()">{{ 'MENU.DESKTOP_APPS' | tr }}</a></li>
+                      <li><a routerLink="/aplicaciones-web" (click)="closeAll()">{{ 'MENU.WEB_APPS' | tr }}</a></li>
+                      <li><a routerLink="/aplicaciones-mobiles" (click)="closeAll()">{{ 'MENU.MOBILE_APPS' | tr }}</a></li>
+                    </ul>
+                  </li>
+                  <li class="sub-menu" [class.menu-open]="isConsultingOpen">
+                    <a
+                      routerLink="/consultoria-sistemas-informacion"
+                      aria-haspopup="true"
+                      [attr.aria-expanded]="isConsultingOpen"
+                      (mouseenter)="openConsulting()"
+                      (focus)="openConsulting()"
+                      (click)="closeAll()"
+                    >{{ 'MENU.CONSULTING' | tr }}</a>
+                    <ul class="submenu2">
+                      <li><a routerLink="/consultoria-sistemas-informacion" (click)="closeAll()">{{ 'MENU.CONSULTING' | tr }}</a></li>
+                      <li><a routerLink="/google-apps-office-365" (click)="closeAll()">{{ 'MENU.GOOGLE_APPS' | tr }}</a></li>
+                    </ul>
+                  </li>
+                  <li><a routerLink="/business-intelligence" (click)="closeAll()">{{ 'MENU.BUSINESS_INTELLIGENCE' | tr }}</a></li>
+                  <li><a routerLink="/artificial-intelligence" (click)="closeAll()">{{ 'MENU.ARTIFICIAL_INTELLIGENCE' | tr }}</a></li>
+                  <li><a routerLink="/estrategia-medios-sociales" (click)="closeAll()">{{ 'MENU.SOCIAL_MEDIA' | tr }}</a></li>
+                </ul>
+              </li>
+              <li routerLinkActive="current"><a routerLink="/nosotros" (click)="closeAll()">{{ 'MENU.ABOUT_US' | tr }}<strong></strong></a></li>
+              <li id="last-li" routerLinkActive="current"><a routerLink="/contacto" (click)="closeAll()">{{ 'MENU.CONTACT' | tr }}<strong></strong></a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+

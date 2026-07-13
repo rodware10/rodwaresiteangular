@@ -1,0 +1,24 @@
+{
+  "COMMON": {
+    "LANGUAGE_SELECTOR": "Language selector"
+  },
+  "MENU": {
+    "HOME": "Home",
+    "SERVICES": "Services",
+    "SOFTWARE_ENGINEERING": "Software Engineering",
+    "DESKTOP_APPS": "Desktop Applications",
+    "WEB_APPS": "Web Applications",
+    "MOBILE_APPS": "Mobile Applications",
+    "CONSULTING": "Information Systems Consulting",
+    "GOOGLE_APPS": "Google Workspace & Microsoft 365",
+    "SOCIAL_MEDIA": "Social Media Strategy",
+    "BUSINESS_INTELLIGENCE": "Business Intelligence",
+    "ARTIFICIAL_INTELLIGENCE": "Artificial Intelligence",
+    "ABOUT_US": "About Us",
+    "CONTACT": "Contact Us"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "All rights reserved",
+    "PRIVACY_POLICY": "Privacy Policy"
+  }
+}

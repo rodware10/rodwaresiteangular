@@ -1,0 +1,352 @@
+﻿html,
+body {
+  min-height: 100%;
+}
+
+.header_menu li {
+  position: relative;
+}
+
+.header_menu li:hover > .submenu,
+.header_menu .sub-menu:hover > .submenu2 {
+  display: block;
+}
+
+.header_menu .submenu,
+.header_menu .submenu2 {
+  display: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+form .success,
+form .success-message {
+  display: none;
+}
+
+form.form-submitted .success,
+form.form-submitted .success-message {
+  display: block;
+}
+
+app-home,
+app-servicios,
+app-ingenieria-software,
+app-aplicaciones-escritorio,
+app-aplicaciones-web,
+app-aplicaciones-mobiles,
+app-consultoria-sistemas-informacion,
+app-google-apps-office-365,
+app-business-intelligence,
+app-artificial-intelligence,
+app-estrategia-medios-sociales,
+app-nosotros,
+app-contacto,
+app-productos,
+app-politica-privacidad {
+  --section-gap: 44px;
+  --row-gap: 30px;
+  --heading-gap: 14px;
+  --text-gap: 14px;
+  --image-gap: 24px;
+  --button-gap: 22px;
+}
+
+app-home .container + .container,
+app-servicios .container + .container,
+app-ingenieria-software .container + .container,
+app-aplicaciones-escritorio .container + .container,
+app-aplicaciones-web .container + .container,
+app-aplicaciones-mobiles .container + .container,
+app-consultoria-sistemas-informacion .container + .container,
+app-google-apps-office-365 .container + .container,
+app-business-intelligence .container + .container,
+app-artificial-intelligence .container + .container,
+app-estrategia-medios-sociales .container + .container,
+app-nosotros .container + .container,
+app-contacto .container + .container,
+app-productos .container + .container,
+app-politica-privacidad .container + .container {
+  margin-top: var(--section-gap);
+}
+
+app-home h1,
+app-servicios h1,
+app-ingenieria-software h1,
+app-aplicaciones-escritorio h1,
+app-aplicaciones-web h1,
+app-aplicaciones-mobiles h1,
+app-consultoria-sistemas-informacion h1,
+app-google-apps-office-365 h1,
+app-business-intelligence h1,
+app-artificial-intelligence h1,
+app-estrategia-medios-sociales h1,
+app-nosotros h1,
+app-contacto h1,
+app-productos h1,
+app-politica-privacidad h1 {
+  margin: var(--section-gap) 0 0;
+}
+
+app-home h2,
+app-servicios h2,
+app-ingenieria-software h2,
+app-aplicaciones-escritorio h2,
+app-aplicaciones-web h2,
+app-aplicaciones-mobiles h2,
+app-consultoria-sistemas-informacion h2,
+app-google-apps-office-365 h2,
+app-business-intelligence h2,
+app-artificial-intelligence h2,
+app-estrategia-medios-sociales h2,
+app-nosotros h2,
+app-contacto h2,
+app-productos h2,
+app-politica-privacidad h2 {
+  margin-top: var(--section-gap);
+}
+
+app-home h1 + p,
+app-home h2 + p,
+app-home h2 + h3,
+app-home h3 + p,
+app-servicios h1 + p,
+app-servicios h2 + p,
+app-servicios h2 + h3,
+app-servicios h3 + p,
+app-ingenieria-software h1 + p,
+app-ingenieria-software h2 + p,
+app-ingenieria-software h2 + h3,
+app-ingenieria-software h3 + p,
+app-aplicaciones-escritorio h1 + p,
+app-aplicaciones-escritorio h2 + p,
+app-aplicaciones-escritorio h2 + h3,
+app-aplicaciones-escritorio h3 + p,
+app-aplicaciones-web h1 + p,
+app-aplicaciones-web h2 + p,
+app-aplicaciones-web h2 + h3,
+app-aplicaciones-web h3 + p,
+app-aplicaciones-mobiles h1 + p,
+app-aplicaciones-mobiles h2 + p,
+app-aplicaciones-mobiles h2 + h3,
+app-aplicaciones-mobiles h3 + p,
+app-consultoria-sistemas-informacion h1 + p,
+app-consultoria-sistemas-informacion h2 + p,
+app-consultoria-sistemas-informacion h2 + h3,
+app-consultoria-sistemas-informacion h3 + p,
+app-google-apps-office-365 h1 + p,
+app-google-apps-office-365 h2 + p,
+app-google-apps-office-365 h2 + h3,
+app-google-apps-office-365 h3 + p,
+app-business-intelligence h1 + p,
+app-business-intelligence h2 + p,
+app-business-intelligence h2 + h3,
+app-business-intelligence h3 + p,
+app-artificial-intelligence h1 + p,
+app-artificial-intelligence h2 + p,
+app-artificial-intelligence h2 + h3,
+app-artificial-intelligence h3 + p,
+app-estrategia-medios-sociales h1 + p,
+app-estrategia-medios-sociales h2 + p,
+app-estrategia-medios-sociales h2 + h3,
+app-estrategia-medios-sociales h3 + p,
+app-nosotros h1 + p,
+app-nosotros h2 + p,
+app-nosotros h2 + h3,
+app-nosotros h3 + p,
+app-contacto h1 + p,
+app-contacto h2 + p,
+app-contacto h2 + h3,
+app-contacto h3 + p,
+app-productos h1 + p,
+app-productos h2 + p,
+app-productos h2 + h3,
+app-productos h3 + p,
+app-politica-privacidad h1 + p,
+app-politica-privacidad h2 + p,
+app-politica-privacidad h2 + h3,
+app-politica-privacidad h3 + p {
+  margin-top: var(--heading-gap);
+}
+
+app-home p + p,
+app-servicios p + p,
+app-ingenieria-software p + p,
+app-aplicaciones-escritorio p + p,
+app-aplicaciones-web p + p,
+app-aplicaciones-mobiles p + p,
+app-consultoria-sistemas-informacion p + p,
+app-google-apps-office-365 p + p,
+app-business-intelligence p + p,
+app-artificial-intelligence p + p,
+app-estrategia-medios-sociales p + p,
+app-nosotros p + p,
+app-contacto p + p,
+app-productos p + p,
+app-politica-privacidad p + p {
+  margin-top: var(--text-gap);
+}
+
+app-home .row,
+app-servicios .row,
+app-ingenieria-software .row,
+app-aplicaciones-escritorio .row,
+app-aplicaciones-web .row,
+app-aplicaciones-mobiles .row,
+app-consultoria-sistemas-informacion .row,
+app-google-apps-office-365 .row,
+app-business-intelligence .row,
+app-artificial-intelligence .row,
+app-estrategia-medios-sociales .row,
+app-nosotros .row,
+app-contacto .row,
+app-productos .row,
+app-politica-privacidad .row {
+  margin-top: var(--row-gap);
+}
+
+app-home img.img1,
+app-home img.img2,
+app-home img.img3,
+app-servicios img.img1,
+app-servicios img.img2,
+app-servicios img.img3,
+app-ingenieria-software img.img1,
+app-ingenieria-software img.img2,
+app-ingenieria-software img.img3,
+app-aplicaciones-escritorio img.img1,
+app-aplicaciones-escritorio img.img2,
+app-aplicaciones-escritorio img.img3,
+app-aplicaciones-web img.img1,
+app-aplicaciones-web img.img2,
+app-aplicaciones-web img.img3,
+app-aplicaciones-mobiles img.img1,
+app-aplicaciones-mobiles img.img2,
+app-aplicaciones-mobiles img.img3,
+app-consultoria-sistemas-informacion img.img1,
+app-consultoria-sistemas-informacion img.img2,
+app-consultoria-sistemas-informacion img.img3,
+app-google-apps-office-365 img.img1,
+app-google-apps-office-365 img.img2,
+app-google-apps-office-365 img.img3,
+app-business-intelligence img.img1,
+app-business-intelligence img.img2,
+app-business-intelligence img.img3,
+app-artificial-intelligence img.img1,
+app-artificial-intelligence img.img2,
+app-artificial-intelligence img.img3,
+app-estrategia-medios-sociales img.img1,
+app-estrategia-medios-sociales img.img2,
+app-estrategia-medios-sociales img.img3,
+app-nosotros img.img1,
+app-nosotros img.img2,
+app-nosotros img.img3,
+app-productos img.img1,
+app-productos img.img2,
+app-productos img.img3 {
+  margin-top: var(--image-gap);
+  margin-right: var(--image-gap);
+  margin-bottom: var(--text-gap);
+}
+
+app-home .more_btn,
+app-home .more_btn2,
+app-servicios .more_btn,
+app-servicios .more_btn2,
+app-ingenieria-software .more_btn,
+app-ingenieria-software .more_btn2,
+app-aplicaciones-escritorio .more_btn,
+app-aplicaciones-escritorio .more_btn2,
+app-aplicaciones-web .more_btn,
+app-aplicaciones-web .more_btn2,
+app-aplicaciones-mobiles .more_btn,
+app-aplicaciones-mobiles .more_btn2,
+app-consultoria-sistemas-informacion .more_btn,
+app-consultoria-sistemas-informacion .more_btn2,
+app-google-apps-office-365 .more_btn,
+app-google-apps-office-365 .more_btn2,
+app-business-intelligence .more_btn,
+app-business-intelligence .more_btn2,
+app-artificial-intelligence .more_btn,
+app-artificial-intelligence .more_btn2,
+app-estrategia-medios-sociales .more_btn,
+app-estrategia-medios-sociales .more_btn2,
+app-nosotros .more_btn,
+app-nosotros .more_btn2,
+app-contacto .more_btn,
+app-contacto .more_btn2,
+app-productos .more_btn,
+app-productos .more_btn2,
+app-politica-privacidad .more_btn,
+app-politica-privacidad .more_btn2 {
+  margin-top: var(--button-gap);
+}
+
+@media only screen and (max-width: 767px) {
+  app-home,
+  app-servicios,
+  app-ingenieria-software,
+  app-aplicaciones-escritorio,
+  app-aplicaciones-web,
+  app-aplicaciones-mobiles,
+  app-consultoria-sistemas-informacion,
+  app-google-apps-office-365,
+  app-business-intelligence,
+  app-artificial-intelligence,
+  app-estrategia-medios-sociales,
+  app-nosotros,
+  app-contacto,
+  app-productos,
+  app-politica-privacidad {
+    --section-gap: 34px;
+    --row-gap: 24px;
+    --image-gap: 18px;
+  }
+
+  app-home img.img1,
+  app-home img.img2,
+  app-home img.img3,
+  app-servicios img.img1,
+  app-servicios img.img2,
+  app-servicios img.img3,
+  app-ingenieria-software img.img1,
+  app-ingenieria-software img.img2,
+  app-ingenieria-software img.img3,
+  app-aplicaciones-escritorio img.img1,
+  app-aplicaciones-escritorio img.img2,
+  app-aplicaciones-escritorio img.img3,
+  app-aplicaciones-web img.img1,
+  app-aplicaciones-web img.img2,
+  app-aplicaciones-web img.img3,
+  app-aplicaciones-mobiles img.img1,
+  app-aplicaciones-mobiles img.img2,
+  app-aplicaciones-mobiles img.img3,
+  app-consultoria-sistemas-informacion img.img1,
+  app-consultoria-sistemas-informacion img.img2,
+  app-consultoria-sistemas-informacion img.img3,
+  app-google-apps-office-365 img.img1,
+  app-google-apps-office-365 img.img2,
+  app-google-apps-office-365 img.img3,
+  app-business-intelligence img.img1,
+  app-business-intelligence img.img2,
+  app-business-intelligence img.img3,
+  app-artificial-intelligence img.img1,
+  app-artificial-intelligence img.img2,
+  app-artificial-intelligence img.img3,
+  app-estrategia-medios-sociales img.img1,
+  app-estrategia-medios-sociales img.img2,
+  app-estrategia-medios-sociales img.img3,
+  app-nosotros img.img1,
+  app-nosotros img.img2,
+  app-nosotros img.img3,
+  app-productos img.img1,
+  app-productos img.img2,
+  app-productos img.img3 {
+    float: none;
+    display: block;
+    margin-right: 0;
+  }
+}
+

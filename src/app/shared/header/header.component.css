@@ -1,0 +1,93 @@
+﻿:host {
+  display: block;
+}
+
+.header_menu li {
+  position: relative;
+}
+
+.header_menu .submenu,
+.header_menu .submenu2 {
+  display: none !important;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.header_menu > li.menu-open > .submenu {
+  display: block !important;
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  top: 38px !important;
+  left: 0 !important;
+}
+
+.header_menu > li > .submenu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -16px;
+  height: 16px;
+}
+
+.header_menu .sub-menu.menu-open > .submenu2 {
+  display: block !important;
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  top: -25px !important;
+  left: 138px !important;
+}
+
+.header_menu .sub-menu > .submenu2::before {
+  content: '';
+  position: absolute;
+  left: -18px;
+  top: 0;
+  width: 18px;
+  height: 100%;
+}
+
+.header_menu .menu-parent::after,
+.header_menu .sub-menu > a::after {
+  content: '';
+  display: inline-block;
+  margin-left: 6px;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  vertical-align: middle;
+}
+
+.header_menu .sub-menu > a::after {
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 5px solid currentColor;
+  border-right: 0;
+}
+
+@media only screen and (max-width: 767px) {
+  nav {
+    float: none;
+    display: block;
+    clear: both;
+    margin-top: 16px;
+  }
+
+  ul.sf-menu > li {
+    float: none;
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+
+  .sf-menu > li > ul,
+  .sf-menu li li ul,
+  .header_menu > li.menu-open > .submenu,
+  .header_menu .sub-menu.menu-open > .submenu2 {
+    position: static !important;
+    width: 100% !important;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,47 @@
+﻿<ng-container *ngIf="translate.currentLang === 'en'; else esContent">
+<div class="container">
+														<h2 class="v2">Products and Solutions</h2>
+							<p>Rodware focuses on custom software instead of one-size-fits-all packages. Each product is shaped around the client process, team, infrastructure, and growth plan.</p>
+							<div class="row">
+								<div class="grid_4">
+									<h3><span class="link2">Business Applications</span></h3>
+									<p>Operational systems, dashboards, reports, workflow tools, and integrations for daily business work.</p>
+								</div>
+								<div class="grid_4">
+									<h3><span class="link2">Web and Mobile Experiences</span></h3>
+									<p>Public websites, private portals, and mobile applications designed for clear use and ongoing improvement.</p>
+								</div>
+								<div class="grid_4">
+									<h3><span class="link2">Data and Automation</span></h3>
+									<p>Process automation, data processing, analytics, and custom connectors between existing systems.</p>
+								</div>
+							</div>
+							<a routerLink="/contacto" class="more_btn">Start a conversation</a>
+													</div>
+					<div class="indent1"></div>
+</ng-container>
+<ng-template #esContent>
+<div class="container">
+														<h2 class="v2">Productos y soluciones</h2>
+							<p>Rodware se enfoca en software a la medida en lugar de paquetes genéricos. Cada producto se define alrededor del proceso, equipo, infraestructura y plan de crecimiento del cliente.</p>
+							<div class="row">
+								<div class="grid_4">
+									<h3><span class="link2">Aplicaciones empresariales</span></h3>
+									<p>Sistemas operativos, paneles, reportes, herramientas de flujo de trabajo e integraciones para la operación diaria.</p>
+								</div>
+								<div class="grid_4">
+									<h3><span class="link2">Experiencias web y móviles</span></h3>
+									<p>Sitios públicos, portales privados y aplicaciones móviles diseñadas para un uso claro y mejora continua.</p>
+								</div>
+								<div class="grid_4">
+									<h3><span class="link2">Datos y automatización</span></h3>
+									<p>Automatización de procesos, procesamiento de datos, analítica y conectores a la medida entre sistemas existentes.</p>
+								</div>
+							</div>
+							<a routerLink="/contacto" class="more_btn">Iniciar conversación</a>
+													</div>
+					<div class="indent1"></div>
+</ng-template>
+
+
+

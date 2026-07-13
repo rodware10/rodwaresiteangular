@@ -1,0 +1,24 @@
+{
+  "COMMON": {
+    "LANGUAGE_SELECTOR": "Selector de idioma"
+  },
+  "MENU": {
+    "HOME": "Inicio",
+    "SERVICES": "Servicios",
+    "SOFTWARE_ENGINEERING": "Ingenieria de Software",
+    "DESKTOP_APPS": "Aplicaciones de Escritorio",
+    "WEB_APPS": "Aplicaciones Web",
+    "MOBILE_APPS": "Aplicaciones para Moviles",
+    "CONSULTING": "Consultoria en Sistemas de Informacion",
+    "GOOGLE_APPS": "Google Workspace & Microsoft 365",
+    "SOCIAL_MEDIA": "Estrategia de Medios Sociales",
+    "BUSINESS_INTELLIGENCE": "Business Intelligence",
+    "ARTIFICIAL_INTELLIGENCE": "Inteligencia Artificial",
+    "ABOUT_US": "Nosotros",
+    "CONTACT": "Contacto"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "Todos los derechos reservados",
+    "PRIVACY_POLICY": "Politica de privacidad"
+  }
+}

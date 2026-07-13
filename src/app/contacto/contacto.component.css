@@ -1,0 +1,29 @@
+﻿:host {
+  display: block;
+}
+
+.contact-button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.contact-button[disabled] {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+#contact-form input.invalid,
+#contact-form textarea.invalid {
+  border-color: #fc4b50;
+}
+
+#contact-form .form-status {
+  display: block;
+  margin-bottom: 12px;
+  position: static;
+}
+
+#contact-form .success-message {
+  display: block;
+}
